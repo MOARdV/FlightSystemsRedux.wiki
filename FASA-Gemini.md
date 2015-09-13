@@ -75,6 +75,19 @@ The LED time display, located directly below the Nav Ball, provides time informa
 The LED d/v display reports either velocity or distance information, depending on the current FD mode.  When the FD is set to Maneuver (MNV), the display shows delta-V (in m/s) remaining on the current maneuver.  When the FD is in Target (TGT), the display reports the distance at closest approach to the target, in km.  The LED is a five-segment display with one decimal of precision (####.#).
 
 ### Altitude
+<a target="_blank" href="https://imageshack.com/i/p3Pxf4p2j"><img src="http://imagizer.imageshack.us/v2/640x480q90/903/Pxf4p2.jpg" border="0"></a>
+
+_Altitude Group_
+
+The Altitude Group provides information related to craft altitude.  Most of these instruments operate during launch / reentry.  The Altitude group consists of a radar altimeter, an atmosphere gauge, a vertical speed indicator, and an altimeter.
+
+The radar altimeter is placed at the top left of the panel, next to the indicator lamps of the Recovery Group.  The radar altimeter operates when the craft is below 1500 meters.  The knob on the lower right corner of the radar altimeter can be used to adjust the warning altitude.  The warning altitude provides an audible cue that the craft is near the ground.  The current setting of the warning altitude can be determined by looking at the orange triangle on the edge of the dial.
+
+The atmosphere gauge provides an approximate atmospheric depth.
+
+The vertical speed indicator provides information on whether the craft is climbing or descending, with a range of +/- 200 meters per second.  This indicator operates in orbit as well as in the atmosphere.
+
+The altimeter, located on the bottom of the panel adjacent to the Engine Control Group, reports craft altitude up to 100,000 meters.
 
 ### Speed
 
