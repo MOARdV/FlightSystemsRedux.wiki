@@ -3,16 +3,16 @@ _FASA Gemini Familiarization Manual_
 
 The FASA Gemini pod is part of the [Frizzank Aeronautical Space Administration](http://forum.kerbalspaceprogram.com/threads/24867) mod package (FASA).  It provides a KSP-adapted version of the Gemini pod flown by NASA in the 1960s.  The MOARdV Flight Systems version 3.0 edition of the FASA Gemini IVA provides a functional interior based on the original Project Gemini cockpit layout, with a number of allowances made to fit in with KSP play and the expanded utility of the pod in ahistorical missions.  This version of the IVA is compatible with FASA versions 5.36 and later (and likely many earlier versions).
 
-The documentation below reflects an in-progress development of this IVA.  It may include incomplete features and temporary props.
+The documentation below reflects an in-progress development of this IVA.  It may include incomplete features and temporary props.  It may also describe some features that are not available yet.
 
 #FEATURES
-In addition to a new IVA configuration, detailed below, the FSR edition includes Module Manager packages to make the following changes to the FASA package:
+In addition to a new IVA configuration, detailed below, the FSR edition includes Module Manager overrides to make the following changes to FASA:
 
 <a target="_blank" href="https://imageshack.com/i/nm3s8zj"><img src="http://imagizer.imageshack.us/v2/640x480q90/850/3s8z.jpg" border="0"></a>
 * The FASA Probe Camera includes an RPM-compatible external camera, providing periscope functionality.
 
 <a target="_blank" href="https://imageshack.com/i/exEOOdoup"><img src="http://imagizer.imageshack.us/v2/640x480q90/537/EOOdou.png" border="0"></a>
-* The FASA Gemini Docking Nosecone likewise includes an RPM-compatible external camera.  In addition, the nose cone includes a radar capable of locking on to targets within 200km of the craft, within 30 degrees of the nose.
+* The FASA Gemini Docking Nosecone likewise includes an RPM-compatible external camera.  In addition, the nose cone includes a radar capable of locking on to targets within 200km of the craft and 30 degrees of the nose.
 
 #INSTRUMENT PANELS
 This section details the instruments and controls found within the FASA Gemini pod.  This section uses the historical terminology to refer to the crew: the _Command Pilot_ sat in the left seat and was responsible for flying the space craft; the _Pilot_ sat in the right seat, and (in later missions) was responsible for EVA and certain scientific experiments.
@@ -46,13 +46,33 @@ The Engine Control Group consists of a master Engine Arm switch located on the l
 
 _Flight Director Group_
 
-The Flight Director Group is a multi-mode instrument cluster design to assist in multiple phases of the flight.  It consists of the Nav Ball, the FDN Mode selector switch, the Flight Director Needle display, the Range / Range Rate display, an LED time display and an LED distance / velocity display.
+The Flight Director Group is a multi-mode instrument cluster design to assist in multiple phases of the flight.  It consists of the Nav Ball, the FDN Mode selector switch, the Flight Director Needle display (center MFD), the Range / Range-Rate display (far right MFD), an LED time display, and an LED distance / velocity display.
 
 #### Nav Ball
 The Nav Ball should be familiar to anyone who's played Kerbal Space Program.
 
-#### Flight Director Needle Mode Selector Switch
-The FDN Mode Selector switch controls the behavior of the remainder of the instruments in this group.  It has four modes: Standby, Maneuver, Target, and Blunt End Forward.
+#### Flight Director Mode Selector Switch
+The FD Mode Selector switch controls the behavior of the remainder of the instruments in this group.  It has four settings: Standby, Maneuver, Target, and Blunt End Forward.
+
+When set to Standby (STBY), the Flight Director is idle.  The FDN display, the Range/Range-Rate display, and the LED distance / velocity display are in standby mode and do not display information.  If a target is selected and the Gemini craft is landed or in a pre-launch configuration, the LED time display will show the countdown to launch-to-rendezvous _(upcoming feature)_.
+
+When set to Maneuver (MNV), the Flight Director is configured to execute a maneuver node.  The Range/Range-Rate display is in standby mode.  The FDN display will show the yaw/pitch offset to align the craft with an active maneuver node.  The needles display alignment within 20 degrees of the axis.  The LED time display will display time until the next maneuver node (or time since the node, if counting upwards), while the LED d/v display will show the delta-V remaining for the active maneuver node.
+
+When set to Target (TGT), the Flight Director provides information needed to rendezvous with a targeted vessel.  The FDN display shows the yaw/pitch offset to align the craft with a target, within 20 degrees.  The Range/Range-Rate display shows distance (out to 10km) and closure rate (in m/s) as numeric values, while the crosshairs show X and Y relative velocity (up to 5 m/s).  The LED time display shows the time to closest approach to the target within the next orbit, and the LED d/v display shows the closest distance in kilometers (with 100 meter accuracy).
+
+When set to Blunt End Forward (BEF), the Flight Director provides information relevant to re-entry - keeping the blunt end (the side with the heat shields) pointed towards the direction of travel.  In this mode, the Range/Range-Rate display is in standby mode, as is the LED d/v display.  The FDN display shows the yaw/pitch offset to align the back of the craft with the surface velocity vector, with a range of +/- 20 degrees on each axis.  The LED time display shows estimated time to landing, if available.
+
+#### Flight Director Needle Display
+The FDN Display uses a MFD prop to simulate the needles found on the Gemini Flight Director instrument.  The needles are represented by a crosshairs symbol that moves across the screen to help align the craft.  The object that the crosshairs point at depend on the mode of the flight director switch, above.
+
+#### Range / Range-Rate Display
+The R/RR Display uses a MFD prop to simulate the Gemini Range/Range-Rate Instrument used for rendezvous and docking.  This instrument is only used in Target (TGT) mode.  It provides information about the distance to the target (out to 10km), the rate of closure to the target, and the lateral and vertical relative velocity components.
+
+#### LED Time Display
+The LED time display, located directly below the Nav Ball, provides time information relevant to the current FD mode.  The time is displayed with four hours digits, two minutes digits, and two seconds digits (HHHH:MM:SS).
+
+#### LED Distance / Velocity Display
+The LED d/v display reports either velocity or distance information, depending on the current FD mode.  When the FD is set to Maneuver (MNV), the display shows delta-V (in m/s) remaining on the current maneuver.  When the FD is in Target (TGT), the display reports the distance at closest approach to the target, in km.  The LED is a five-segment display with one decimal of precision (####.#).
 
 ### Altitude
 
