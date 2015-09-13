@@ -90,8 +90,24 @@ The vertical speed indicator provides information on whether the craft is climbi
 The altimeter, located on the bottom of the panel adjacent to the Engine Control Group, reports craft altitude up to 100,000 meters.
 
 ### Speed
+<a target="_blank" href="https://imageshack.com/i/pbmHCJPHj"><img src="http://imagizer.imageshack.us/v2/640x480q90/911/mHCJPH.jpg" border="0"></a>
+
+_Speed Group_
+
+The Speed Group provides readouts related to craft speed.  The Speed Group consists of a Mach Speed gauge, an LED Speed Display, a Speed Mode button, and Speed Mode indicator lamps.
+
+The Mach Speed gauge operates only in the atmosphere, and it indicates speeds of Mach 3.0 or lower (Mach 2.0 or lower on the dial gauge).
+
+The LED Speed Display displays the current speed in one of three modes: Surface Speed, Orbital Speed, or Target Relative Speed.  The three speed mode indicator lamps to the left of the display report the current speed: the bottom green lamp illuminates when the speed is surface-relative.  The middle blue lamp illuminates when the speed is orbital speed.  The upper yellow-white lamp illuminates when the display is in Target Relative mode.
+
+The Speed Mode button selects which mode is active.
 
 ### Rendezvous Operations
+<a target="_blank" href="https://imageshack.com/i/ey5EF81Fj"><img src="http://imagizer.imageshack.us/v2/640x480q90/538/5EF81F.jpg" border="0"></a>
+
+_Rendezvous Operations Group_
+
+The Rendezvous Operations Group provides controls and instruments related to rendezvous.  It consists of the RCS translation controls, the Precision Mode switch, the Monopropellant Fuel gauge, and the RCS Enabled and Approach indicator lamps.  The Precision Mode switch can be used to allow for finer control of the craft during docking operations.  The Monopropellant Fuel Gauge reports the fuel available for docking operations.  The RCS enabled lamp illuminates when RCS has been switched on.  The Approach indicator lamp lights up when the spacecraft is getting closer to its target.
 
 ### Recovery
 
