@@ -110,8 +110,24 @@ _Rendezvous Operations Group_
 The Rendezvous Operations Group provides controls and instruments related to rendezvous.  It consists of the RCS translation controls, the Precision Mode switch, the Monopropellant Fuel gauge, and the RCS Enabled and Approach indicator lamps.  The Precision Mode switch can be used to allow for finer control of the craft during docking operations.  The Monopropellant Fuel Gauge reports the fuel available for docking operations.  The RCS enabled lamp illuminates when RCS has been switched on.  The Approach indicator lamp lights up when the spacecraft is getting closer to its target.
 
 ### Recovery
+<a target="_blank" href="https://imageshack.com/i/exdgmGQTj"><img src="http://imagizer.imageshack.us/v2/640x480q90/537/dgmGQT.jpg" border="0"></a>
+
+_Recovery Group_
+
+The Recovery Group provides information during the reentry and landing phases of the mission.
+
+On the left side of the console are a Parachute Armed indicator, the emergency Parachute Deploy illuminated button, and three indicator lamps.  The upper lamp illuminates green when Periapsis is between 25km and 35km, providing for a nominal reentry profile.  The middle lamp illuminates at 8.5km to indicate that the drogue chute should deploy, since the craft is subsonic at this altitude during nominal reentry.  The lower lamp illuminates at 3.0km to indicate that the main chute should be deployed.
+
+_(The Parachute Armed indicator functions only when RealChute is installed.  The 8.5km and 3.0km altitudes were chosen for use with RealChute, although the ModuleManager configs included in RealChute for FASA Gemini have not been updated for KSP 1.0.4)_
+
+On the upper right side of the console is a G-meter gauge to report g-forces on the pod.  There are also four indicators: Air Braking, illuminated when at least 0.05g of atmospheric drag is affecting the craft while the craft is unpowered; Ablation, illuminated when the heat shield is ablating; High G, illuminated when the craft is undergoing at least 3g of acceleration; and Speed, which illuminates when the craft is less than 1500 meters from the surface and descending at a rate that will cause catastrophic impact damage.
 
 ### Abort
+<a target="_blank" href="https://imageshack.com/i/f091tzLXj"><img src="http://imagizer.imageshack.us/v2/640x480q90/540/91tzLX.jpg" border="0"></a>
+
+_Abort Group_
+
+The Abort Group on the Command Pilot's main panel consists of the abort button on the left side of the panel.  The button is a two-stage system, consisting of a safety cover to prevent accidental presses as well as the abort button.  Typical flight procedures have the Command Pilot open the safety cover prior to launch, and close the cover once the craft has passed the abort point during ascent.
 
 ## Overhead Switch and Circuit Breaker Panel
 (illustration goes here)
