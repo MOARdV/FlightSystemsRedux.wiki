@@ -29,53 +29,33 @@ The Left Switch and Circuit Breaker Panel provides the Command Pilot access to t
 In addition, the Command Pilot's EVA hatch lever is positioned on the left sidewall above and aft of the panel.
 
 ## Command Pilot Main Instrument Panel
-<a target="_blank" href="https://imageshack.com/i/p1bznEbtj"><img src="http://imagizer.imageshack.us/v2/640x480q90/901/bznEbt.jpg" border="0"></a>
 
 _Command Pilot Main Instrument Panel_
 
 The Command Pilot Main Instrument Panel provides most of the instrumentation required to operate the Gemini capsule during all phases of flight.  It is divided into several sections.
 
 ### Engine Control
-<a target="_blank" href="https://imageshack.com/i/iprOzf32j"><img src="http://imagizer.imageshack.us/v2/640x480q90/673/rOzf32.jpg" border="0"></a>
+
 _Engine Control Group_
 
 The Engine Control Group consists of a master Engine Arm switch located on the left side of the panel, Full Throttle and Cut Throttle illuminated control buttons on the lower left corner of the panel, engine throttle and thrust indicators on the upper right side of the panel, and Engine Overheat and Engine Fault warning lamps adjacent to the throttle / thrust instrument.
 
 ### Flight Director
-<a target="_blank" href="https://imageshack.com/i/idXAjznPj"><img src="http://imagizer.imageshack.us/v2/640x480q90/661/XAjznP.jpg" border="0"></a>
 
 _Flight Director Group_
 
 The Flight Director Group is a multi-mode instrument cluster design to assist in multiple phases of the flight.  It consists of the Nav Ball, the FDN Mode selector switch, the Flight Director Needle display (center MFD), the Range / Range-Rate display (far right MFD), an LED time display, and an LED distance / velocity display.
 
 #### Nav Ball
-The Nav Ball should be familiar to anyone who's played Kerbal Space Program.
 
 #### Flight Director Mode Selector Switch
-The FD Mode Selector switch controls the behavior of the remainder of the instruments in this group.  It has four settings: Standby, Maneuver, Target, and Blunt End Forward.
-
-When set to Standby (STBY), the Flight Director is idle.  The FDN display, the Range/Range-Rate display, and the LED distance / velocity display are in standby mode and do not display information.  If a target is selected and the Gemini craft is landed or in a pre-launch configuration, the LED time display will show the countdown to launch-to-rendezvous _(upcoming feature)_.
-
-When set to Maneuver (MNV), the Flight Director is configured to execute a maneuver node.  The Range/Range-Rate display is in standby mode.  The FDN display will show the yaw/pitch offset to align the craft with an active maneuver node.  The needles display alignment within 20 degrees of the axis.  The LED time display will display time until the next maneuver node (or time since the node, if counting upwards), while the LED d/v display will show the delta-V remaining for the active maneuver node.
-
-When set to Target (TGT), the Flight Director provides information needed to rendezvous with a targeted vessel.  The FDN display shows the yaw/pitch offset to align the craft with a target, within 20 degrees.  The Range/Range-Rate display shows distance (out to 10km) and closure rate (in m/s) as numeric values, while the crosshairs show X and Y relative velocity (up to 5 m/s).  The LED time display shows the time to closest approach to the target within the next orbit, and the LED d/v display shows the closest distance in kilometers (with 100 meter accuracy).
-
-When set to Blunt End Forward (BEF), the Flight Director provides information relevant to re-entry - keeping the blunt end (the side with the heat shields) pointed towards the direction of travel.  In this mode, the Range/Range-Rate display is in standby mode, as is the LED d/v display.  The FDN display shows the yaw/pitch offset to align the back of the craft with the surface velocity vector, with a range of +/- 20 degrees on each axis.  The LED time display shows estimated time to landing, if available.
-
-#### Flight Director Needle Display
-The FDN Display uses a MFD prop to simulate the needles found on the Gemini Flight Director instrument.  The needles are represented by a crosshairs symbol that moves across the screen to help align the craft.  The object that the crosshairs point at depend on the mode of the flight director switch, above.
-
 #### Range / Range-Rate Display
-The R/RR Display uses a MFD prop to simulate the Gemini Range/Range-Rate Instrument used for rendezvous and docking.  This instrument is only used in Target (TGT) mode.  It provides information about the distance to the target (out to 10km), the rate of closure to the target, and the lateral and vertical relative velocity components.
 
 #### LED Time Display
-The LED time display, located directly below the Nav Ball, provides time information relevant to the current FD mode.  The time is displayed with four hours digits, two minutes digits, and two seconds digits (HHHH:MM:SS).
 
 #### LED Distance / Velocity Display
-The LED d/v display reports either velocity or distance information, depending on the current FD mode.  When the FD is set to Maneuver (MNV), the display shows delta-V (in m/s) remaining on the current maneuver.  When the FD is in Target (TGT), the display reports the distance at closest approach to the target, in km.  The LED is a five-segment display with one decimal of precision (####.#).
 
 ### Altitude
-<a target="_blank" href="https://imageshack.com/i/p3Pxf4p2j"><img src="http://imagizer.imageshack.us/v2/640x480q90/903/Pxf4p2.jpg" border="0"></a>
 
 _Altitude Group_
 
@@ -90,7 +70,6 @@ The vertical speed indicator provides information on whether the craft is climbi
 The altimeter, located on the bottom of the panel adjacent to the Engine Control Group, reports craft altitude up to 100,000 meters.
 
 ### Speed
-<a target="_blank" href="https://imageshack.com/i/pbmHCJPHj"><img src="http://imagizer.imageshack.us/v2/640x480q90/911/mHCJPH.jpg" border="0"></a>
 
 _Speed Group_
 
@@ -103,14 +82,12 @@ The LED Speed Display displays the current speed in one of three modes: Surface 
 The Speed Mode button selects which mode is active.
 
 ### Rendezvous Operations
-<a target="_blank" href="https://imageshack.com/i/ey5EF81Fj"><img src="http://imagizer.imageshack.us/v2/640x480q90/538/5EF81F.jpg" border="0"></a>
 
 _Rendezvous Operations Group_
 
 The Rendezvous Operations Group provides controls and instruments related to rendezvous.  It consists of the RCS translation controls, the Precision Mode switch, the Monopropellant Fuel gauge, and the RCS Enabled and Approach indicator lamps.  The Precision Mode switch can be used to allow for finer control of the craft during docking operations.  The Monopropellant Fuel Gauge reports the fuel available for docking operations.  The RCS enabled lamp illuminates when RCS has been switched on.  The Approach indicator lamp lights up when the spacecraft is getting closer to its target.
 
 ### Recovery
-<a target="_blank" href="https://imageshack.com/i/exdgmGQTj"><img src="http://imagizer.imageshack.us/v2/640x480q90/537/dgmGQT.jpg" border="0"></a>
 
 _Recovery Group_
 
@@ -123,7 +100,6 @@ _(The Parachute Armed indicator functions only when RealChute is installed.  The
 On the upper right side of the console is a G-meter gauge to report g-forces on the pod.  There are also four indicators: Air Braking, illuminated when at least 0.05g of atmospheric drag is affecting the craft while the craft is unpowered; Ablation, illuminated when the heat shield is ablating; High G, illuminated when the craft is undergoing at least 3g of acceleration; and Speed, which illuminates when the craft is less than 1500 meters from the surface and descending at a rate that will cause catastrophic impact damage.
 
 ### Abort
-<a target="_blank" href="https://imageshack.com/i/f091tzLXj"><img src="http://imagizer.imageshack.us/v2/640x480q90/540/91tzLX.jpg" border="0"></a>
 
 _Abort Group_
 
