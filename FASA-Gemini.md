@@ -30,62 +30,80 @@ In addition, the Command Pilot's EVA hatch lever is positioned on the left sidew
 
 ## Command Pilot Main Instrument Panel
 
+<a target="_blank" href="https://imageshack.com/i/p5e1Ecsnj"><img src="http://imagizer.imageshack.us/v2/640x480q90/905/e1Ecsn.jpg" border="0"></a>
+
 _Command Pilot Main Instrument Panel_
 
 The Command Pilot Main Instrument Panel provides most of the instrumentation required to operate the Gemini capsule during all phases of flight.  It is divided into several sections.
 
 ### Engine Control
 
+<a target="_blank" href="https://imageshack.com/i/pa8iadjzj"><img src="http://imagizer.imageshack.us/v2/640x480q90/910/8iadjz.jpg" border="0"></a>
+
 _Engine Control Group_
 
-The Engine Control Group consists of a master Engine Arm switch located on the left side of the panel, Full Throttle and Cut Throttle illuminated control buttons on the lower left corner of the panel, engine throttle and thrust indicators on the upper right side of the panel, and Engine Overheat and Engine Fault warning lamps adjacent to the throttle / thrust instrument.
+The Engine Control Group consists of a master Engine Arm switch located on the left side of the panel, Full Throttle and Cut Throttle illuminated control buttons on the lower left corner of the panel, engine throttle and thrust indicators on the upper right side of the panel, and Engine Overheat and Engine Fault warning lamps on the indicator panel adjacent to the throttle / thrust instrument.
 
 ### Flight Director
 
+<a target="_blank" href="https://imageshack.com/i/pbd4pGP7j"><img src="http://imagizer.imageshack.us/v2/640x480q90/911/d4pGP7.jpg" border="0"></a>
+
 _Flight Director Group_
 
-The Flight Director Group is a multi-mode instrument cluster design to assist in multiple phases of the flight.  It consists of the Nav Ball, the FDN Mode selector switch, the Flight Director Needle display (center MFD), the Range / Range-Rate display (far right MFD), an LED time display, and an LED distance / velocity display.
+The Flight Director Group is a multi-mode instrument cluster design to assist in multiple phases of the flight.  It consists of the Flight Director / Attitude Indicator display, the FDAI Guidance Mode Selector Panel, the Rate Scale Selector, and the Error Scale Selector.
 
-#### Nav Ball
+#### Flight Director / Attitude Indicator
 
-#### Flight Director Mode Selector Switch
-#### Range / Range-Rate Display
+The Flight Director / Attitude Indicator (FDAI) provides the crew with information about the craft's orientation and tumble rate.
 
-#### LED Time Display
+The center of the FDAI is the Nav Ball, which provides information about the craft's orientation with respect to the body it is orbiting.
 
-#### LED Distance / Velocity Display
+Tumble rate information is broken down into the roll rate (white gauge on the top), the yaw rate (gauge on the bottom), and the pitch rate (gauge on the right).  All rates are in degrees per second. The scale of the displays are controlled by the Rate Scale Selector described below.
+
+The yellow error needles above the Nav Ball provide information on the craft's orientation relative to a selected direction, as controlled by the FDAI Guidance Mode Selector Panel (described below).  The scale of the needles is controlled by the Error Scale Selector, below.
+
+Mode flags can appear on the edges of the FDAI to provide status information.  When the unit is switched off, the OFF flag is visible.  When the unit is configured for docking port alignment, the DP flag is visible in the upper-right quadrant.  When the unit is set to an invalid mode, the ERR flag is visible in the upper-left quadrant.  In the above image, the ERR flag is visible because the FDAI is configured for maneuver node alignment, but no maneuver nodes are active.
+
+#### FDAI Guidance Mode Selector Panel
+
+The FDAI Guidance Mode Selector Panel controls the function of the error needles on the FDAI.  The control consists of a selector knob, a +/- selector switch, a Sync to SAS switch, and two indicator flags.
+
+The selector knob controls the error needles mode when the Sync to SAS switch is off, while the +/- selector switch determines which sub-mode is active, as described here.  The sub-modes are in parentheses.  
+
+* SURFACE (surface-relative prograde / retrograde),
+* ORBITAL (prograde / retrograde),
+* RADIAL (radial out / in),
+* NORMAL (normal + / normal -),
+* M.NODE (maneuver node),
+* TARGET (target + / docking port alignment),
+* R.VEL (target relative prograde / retrograde),
+
+If an invalid mode is selected (TARGET or R.VEL with no target selected, M.NODE with no maneuver node scheduled), the error flag is visible.  In the above image, it is visible since the FDAI is set to M.NODE without an active node.
+
+When the Sync to SAS switch is on, the selector knob is ignored.  Instead, the Sync to SAS flag is active, and the error needles display the error relative to the currently active SAS mode.  Note that when SAS is set to Stability Assist, the error flag is active and the error needles are disabled.
+
+#### Rate Scale Selector
+
+The Rate Scale Selector knob allows the command pilot to change the roll, yaw, and pitch rate scales on the FDAI (the black arrows on the white strips on the top, bottom, and right side of the nav ball, respectively).  Available settings are 10°/sec, 50°/sec, and 100°/sec.
+
+#### Error Scale Selector
+
+The Error Scale Selector knob allows the command pilot to change the scale of the roll, yaw, and pitch error needles on the FDAI (the yellow bars that move over the top of the navball).  Available settings are 12°, 60°, and 120°.
 
 ### Altitude
 
 _Altitude Group_
 
-The Altitude Group provides information related to craft altitude.  Most of these instruments operate during launch / reentry.  The Altitude group consists of a radar altimeter, an atmosphere gauge, a vertical speed indicator, and an altimeter.
-
-The radar altimeter is placed at the top left of the panel, next to the indicator lamps of the Recovery Group.  The radar altimeter operates when the craft is below 1500 meters.  The knob on the lower right corner of the radar altimeter can be used to adjust the warning altitude.  The warning altitude provides an audible cue that the craft is near the ground.  The current setting of the warning altitude can be determined by looking at the orange triangle on the edge of the dial.
-
-The atmosphere gauge provides an approximate atmospheric depth.
-
-The vertical speed indicator provides information on whether the craft is climbing or descending, with a range of +/- 200 meters per second.  This indicator operates in orbit as well as in the atmosphere.
-
-The altimeter, located on the bottom of the panel adjacent to the Engine Control Group, reports craft altitude up to 100,000 meters.
 
 ### Speed
 
 _Speed Group_
 
-The Speed Group provides readouts related to craft speed.  The Speed Group consists of a Mach Speed gauge, an LED Speed Display, a Speed Mode button, and Speed Mode indicator lamps.
-
-The Mach Speed gauge operates only in the atmosphere, and it indicates speeds of Mach 3.0 or lower (Mach 2.0 or lower on the dial gauge).
-
-The LED Speed Display displays the current speed in one of three modes: Surface Speed, Orbital Speed, or Target Relative Speed.  The three speed mode indicator lamps to the left of the display report the current speed: the bottom green lamp illuminates when the speed is surface-relative.  The middle blue lamp illuminates when the speed is orbital speed.  The upper yellow-white lamp illuminates when the display is in Target Relative mode.
-
-The Speed Mode button selects which mode is active.
 
 ### Rendezvous Operations
 
 _Rendezvous Operations Group_
 
-The Rendezvous Operations Group provides controls and instruments related to rendezvous.  It consists of the RCS translation controls, the Precision Mode switch, the Monopropellant Fuel gauge, and the RCS Enabled and Approach indicator lamps.  The Precision Mode switch can be used to allow for finer control of the craft during docking operations.  The Monopropellant Fuel Gauge reports the fuel available for docking operations.  The RCS enabled lamp illuminates when RCS has been switched on.  The Approach indicator lamp lights up when the spacecraft is getting closer to its target.
 
 ### Recovery
 
@@ -108,14 +126,78 @@ The Abort Group on the Command Pilot's main panel consists of the abort button o
 ## Overhead Switch and Circuit Breaker Panel
 (illustration goes here)
 
+The Overhead Switch and Circuit Breaker Panel provide illuminated buttons for controlling MechJeb's SmartASS feature.
+
 ## Center Console (Upper Assembly)
-(illustration goes here)
+
+<a target="_blank" href="https://imageshack.com/i/p7RozboVj"><img src="http://imagizer.imageshack.us/v2/640x480q90/907/RozboV.jpg" border="0"></a>
+
+_Center Console, Upper_
+
+The Upper Center Console provides a number of functions:
+
+* Cooling system management,
+* Sequencer controls,
+* Staging controls,
+* Fuel gauge and cabin temperature gauge,
+* Computer altitude display panel,
+* Acceleration gauge,
+* Primary time display,
+* Target Docking Apparatus (TDA) control,
+* Power Management,
+* Radio Mode,
+* Dynamic / Static pressure gauges,
+* Indicator Lamps
+
+The cooling management switches on the top of the console are decorative.
+
+The sequencer control switches on the left side of the panel control ascent guidance, maneuver node execution, docking autopilot, and landing guidance when MechJeb is installed.
+
+The altitude display panel ('DSKY panel') provides current orbit information.  It has indicator lamps indicating a stable orbit, an orbit that escapes the current SoI, an orbit that will aerobrake, and an orbit that will lithobrake (hit the current world).  The 3-line numeric display reports the Ap, Pe, and current altitude in km.  The mode select switch can change the scale of the display between HIGH (10 meter precision), LOW (1km precision), and INC (1km precision for the Ap and Pe, and the orbital inclination on the third line).
+
+The Primary Time Display can be set to display the current mission time (MET), the next KAC Alarm time (ALARM), or the time to the next apsis (APSIS).  Indicator flags on the right on this panel show which times are valid (MET, KAC, AP, and PE).
+
+The Target Docking Apparatus control provides lamps to indicate that the dock is ready and that the craft is docked, as well as a button to initiate undocking.
+
+The power management panel shows the current charge rate and battery charge levels.  It includes a switch to enable the onboard fuel cell / generator, and a charge lamp that displays when the battery level is increasing.
 
 ## Center Console (Lower Assembly)
-(illustration goes here)
+<a target="_blank" href="https://imageshack.com/i/paQlKDxwj"><img src="http://imagizer.imageshack.us/v2/640x480q90/910/QlKDxw.jpg" border="0"></a>
+
+_Center Console, Lower_
+
+The Lower Center Console contains controls for:
+
+* The docking radar (including enabling the radar ranging mode),
+* The SAS mode select buttons, 
+* The speed mode button and mode indicator flags,
+* The SAS enable switch, the MechJeb Kill Rot switch, and the MechJeb Landing Computer enable switch.
+* Landing gear and brake switches
+* The RCS switch (ATT CTL - attitude control) and the OAMS/RCS switch.
+* The Computer Reset (COMP RST), Clear Maneuver Nodes (CLR NODE), and Clear Target (CLR TRGT) buttons.
+* The Parachute Arm and Parachute Deploy illuminated buttons.
+* The control stick.
+
+The docking radar is installed on the docking port on the nose of the Gemini craft.  It will automatically lock on to the nearest craft in front of Gemini, and within 200km.  When the target is close enough, the radar will automatically select the nearest available docking port.
+
+The Mode button and the three flag indicators next to it show the current SAS / KSP nav ball mode (surface, orbit, or target).  It has no effect on the FDAI, but it does affect the prograde / retrograde SAS modes.
+
+OAMS/RCS switch is used to enable fuel reserves by clicking it to switch from OAMS to RCS.  If no fuel reserves were designated, the switch will be fixed in the RCS position.  _On Gemini, the OAMS was the Orbital Attitude and Maneuver System used to control the craft in orbit.  It corresponds to KSP's RCS.  The Gemini RCS was Reentry Control System, the RCS ports on the nose of the pod that were used to keep Gemini pointed Blunt-End Forward during reentry.  NASA policy was that if the reentry control system was engaged, the mission was to be aborted ASAP, since running out of fuel for the RCS system during reentry would be catastrophic._
+
+The Computer Reset button turns off MechJeb functions.  It's a convenience button for when you want to turn off MJ and switch on SAS.
+
+The Parachute Arm button only works if RealChute is installed.
 
 ## Pilot Main Instrument Panel
-(illustration goes here)
+<a target="_blank" href="https://imageshack.com/i/p7vQfBewj"><img src="http://imagizer.imageshack.us/v2/640x480q90/907/vQfBew.jpg" border="0"></a>
+
+_Pilot Main Instrument Panel_
+
+The Pilot Main Instrument Panel is primarily configured for managing the flight computer.  It includes controls for fetching and setting assorted altitudes and selecting launch inclination.
 
 ## Right Switch and Circuit Breaker Panel
-(illustration goes here)
+<a target="_blank" href="https://imageshack.com/i/hl6NVtdmj"><img src="http://imagizer.imageshack.us/v2/640x480q90/633/6NVtdm.jpg" border="0"></a>
+
+_Right Switch and Circuit Breaker Panel_
+
+The Right Switch and Circuit Breaker Panel has switches for the control panel backlights, the cabin overhead lights, and external lights.  It also has a switch to enable precision control mode and a repeated of the docking translation controls.
