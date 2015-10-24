@@ -104,7 +104,7 @@ The Digital Flight Information Display (DFID) provides context-specific flight i
 
 **NODE** - When the M.NODE mode is selected, the 2-line display shows delta-V remaining on the next planned maneuver, accurate to 0.1 m/s, on the upper line.  The lower line displays orbital speed.  The time display shows time remaining until the scheduled maneuver node, or time elapsed since the maneuver node.  If no node is scheduled, the dV reports '0.0' and the time display shows no data.
 
-**TARGET** - When one of the target modes are selected (TARGET, R.VEL), ...
+**TARGET** - When one of the target modes are selected (TARGET, R.VEL), the first line of the 2-line display shows either the closest distance to the target during the next orbit, accurate to 0.1km, or, if the Radar Range/Track switch on the lower center console is set to 'RANGE', it displays the range to the target in meters.  The bottom line of the 2-line display shows the speed of the Gemini relative to the target.  The time display shows the time until the closest approach to the target during the next orbit.  If no target is selected, the displays show no data.
 
 When the FDAI is set to SAS mode, the SAS mode controls the DFID mode.
 
