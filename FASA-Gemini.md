@@ -92,6 +92,8 @@ The Error Scale Selector knob allows the command pilot to change the scale of th
 
 ### Digital Flight Information Display
 
+<a target="_blank" href="https://imageshack.com/i/pbnnRyCTj"><img src="http://imagizer.imageshack.us/v2/640x480q90/911/nnRyCT.jpg" border="0"></a>
+
 _Digital Flight Information Display Group_
 
 The Digital Flight Information Display (DFID) provides context-specific flight information.  It consists of two electro-luminescent numeric displays.  The first display is a two-line four-digit output, while the second is a six digit time display.  Data content is selected using the FDAI GUID control, as follows.
@@ -107,31 +109,41 @@ The Digital Flight Information Display (DFID) provides context-specific flight i
 When the FDAI is set to SAS mode, the SAS mode controls the DFID mode.
 
 ### Altitude
+<a target="_blank" href="https://imageshack.com/i/hlApuKZ3j"><img src="http://imagizer.imageshack.us/v2/640x480q90/633/ApuKZ3.jpg" border="0"></a>
 
 _Altitude Group_
 
+The Altitude group provides analog gauges to report altitude and vertical speed.  It consists of a radar altimeter, a vertical speed indicator, and an analog altimeter.
 
-### Speed
+The radar altimeter engages automatically at 1500m.  It includes an optional altitude warning signal, selected by clicking the knob in the lower right of the instrument.  The orange triangle on the edge of the altimeter moves to indicate the warning altitude in response to this action.
 
-_Speed Group_
-
+The vertical speed indicator and altimeter both function in normal fashion (like stock KSP instruments), although the altimeter has a limit of 100,000 meters.
 
 ### Rendezvous Operations
+<a target="_blank" href="https://imageshack.com/i/p7EGRj6mj"><img src="http://imagizer.imageshack.us/v2/640x480q90/907/EGRj6m.jpg" border="0"></a>
 
 _Rendezvous Operations Group_
 
+The Rendezvous Operations Group includes the Monopropellant fuel gauge, the RCS enabled indicator flag, the translation controls, the X-Pointer display, the X-Pointer Error flag indicator, and the X-Pointer Mode Select switch and Scale switch.
+
+The X-Pointer operates in one of four modes: Standby (OFF), Landing (LDG), Docking Distance (DOCK/DIST), and Docking Velocity (DOCK/VEL).
+
+Landing mode provides the translational velocities of the Gemini, assuming the craft is configured for a nose-up landing.  Docking Distance shows the displacement between the Gemini and its selected target, and Docking Velocity shows the translational velocities of the Gemini relative to its current target.  If an invalid mode is selected (LDG when above 5km, DOCK/DIST or DOCK/VEL with no target), the needles stay zeroed and the error flag is enabled.
+
+The scale of the display can be changed using the Scale switch - at the '1/10' setting, the scale shows values in the range of -2 to +2 in each axis.  At the '1' setting, the scale is -20 to +20, and at the '10' setting, the scale is -200 to +200.
 
 ### Recovery
+<a target="_blank" href="https://imageshack.com/i/pb0SJOnkj"><img src="http://imagizer.imageshack.us/v2/640x480q90/911/0SJOnk.jpg" border="0"></a>
 
 _Recovery Group_
 
 The Recovery Group provides information during the reentry and landing phases of the mission.
 
-On the left side of the console are a Parachute Armed indicator, the emergency Parachute Deploy illuminated button, and three indicator lamps.  The upper lamp illuminates green when Periapsis is between 25km and 35km, providing for a nominal reentry profile.  The middle lamp illuminates at 8.5km to indicate that the drogue chute should deploy, since the craft is subsonic at this altitude during nominal reentry.  The lower lamp illuminates at 3.0km to indicate that the main chute should be deployed.
+On the left side of the console are a Parachute Armed indicator, the emergency Parachute Deploy illuminated button, and three indicator lamps.  The upper lamp illuminates green when Periapsis is between 28km and 35km, providing for a nominal reentry profile with stock aerodynamics.  The middle lamp illuminates at 8.5km to indicate that the drogue chute should deploy, since the craft is subsonic at this altitude during nominal reentry.  The lower lamp illuminates at 3.0km to indicate that the main chute should be deployed.
 
 _(The Parachute Armed indicator functions only when RealChute is installed.  The 8.5km and 3.0km altitudes were chosen for use with RealChute, although the ModuleManager configs included in RealChute for FASA Gemini have not been updated for KSP 1.0.4)_
 
-On the upper right side of the console is a G-meter gauge to report g-forces on the pod.  There are also four indicators: Air Braking, illuminated when at least 0.05g of atmospheric drag is affecting the craft while the craft is unpowered; Ablation, illuminated when the heat shield is ablating; High G, illuminated when the craft is undergoing at least 3g of acceleration; and Speed, which illuminates when the craft is less than 1500 meters from the surface and descending at a rate that will cause catastrophic impact damage.
+There are also three indicators on the upper right side of the console: Air Braking, illuminated when at least 0.05g of atmospheric drag is affecting the craft while the craft is unpowered; Ablation, illuminated when the heat shield is ablating; and High G, illuminated when the craft is undergoing at least 3g of acceleration.
 
 ### Abort
 
@@ -140,7 +152,7 @@ _Abort Group_
 The Abort Group on the Command Pilot's main panel consists of the abort button on the left side of the panel.  The button is a two-stage system, consisting of a safety cover to prevent accidental presses as well as the abort button.  Typical flight procedures have the Command Pilot open the safety cover prior to launch, and close the cover once the craft has passed the abort point during ascent.
 
 ## Overhead Switch and Circuit Breaker Panel
-(illustration goes here)
+_(illustration goes here)_
 
 The Overhead Switch and Circuit Breaker Panel provide illuminated buttons for controlling MechJeb's SmartASS feature.
 
