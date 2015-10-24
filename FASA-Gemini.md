@@ -90,6 +90,22 @@ The Rate Scale Selector knob allows the command pilot to change the roll, yaw, a
 
 The Error Scale Selector knob allows the command pilot to change the scale of the roll, yaw, and pitch error needles on the FDAI (the yellow bars that move over the top of the navball).  Available settings are 12°, 60°, and 120°.
 
+### Digital Flight Information Display
+
+_Digital Flight Information Display Group_
+
+The Digital Flight Information Display (DFID) provides context-specific flight information.  It consists of two electro-luminescent numeric displays.  The first display is a two-line four-digit output, while the second is a six digit time display.  Data content is selected using the FDAI GUID control, as follows.
+
+**SURFACE** - When a surface mode is selected, the 2-line display shows no data on the upper line and surface speed on the lower line.  When the GUID direction selector is set to '+', the time display shows a countdown to a launch-to-rendezvous if a target is selected.  When the selector is set to '-', the time display shows the time to impact when the landing computer is enabled (see Center Console, Lower) _(requires MechJeb)_.
+
+**ORBIT** - When one of the orbit modes are selected (ORBITAL, RADIAL, NORMAL), the 2-line display shows no data on the upper line and orbital speed on the lower line.  The time display also shows no data.
+
+**NODE** - When the M.NODE mode is selected, the 2-line display shows delta-V remaining on the next planned maneuver, accurate to 0.1 m/s, on the upper line.  The lower line displays orbital speed.  The time display shows time remaining until the scheduled maneuver node, or time elapsed since the maneuver node.  If no node is scheduled, the dV reports '0.0' and the time display shows no data.
+
+**TARGET** - When one of the target modes are selected (TARGET, R.VEL), ...
+
+When the FDAI is set to SAS mode, the SAS mode controls the DFID mode.
+
 ### Altitude
 
 _Altitude Group_
