@@ -1,0 +1,1 @@
+The MOARdV Flight Systems update to the [Yarbrough Mk. 1-1A2](http://forum.kerbalspaceprogram.com/index.php?/topic/88604-wip-105-2-kerbal-command-pod-mk-1-1-a2-alpha-04-spacedock) two-kerbal command pod is a modernized design, as opposed to the older FASA Gemini design.
