@@ -33,7 +33,7 @@ TL;DR: start playing.  Almost everything is clickable, or it provides informatio
 
 Long version: Read the familiarization manual for the IVA you are using.
 
-Manual: [FASA Gemini](FASA Gemini)
+Manual: [FASA Gemini](Manual FASA Gemini)
 
 Manual: [Yarbrough Mk. 1-1 A2](Yarbrough Mk1-1A2)
 
