@@ -1,4 +1,4 @@
-The FDAI (Flight Director / Attitude Indicator) is a replacement for the NavBall.  It provides more information and greater control than the stock NavBall.  There are three components to the FDAI: The FDAI instrument itself, the FDAI GUID mode control panel, and the scale selector switches.  Each are described below.
+The FDAI (Flight Director / Attitude Indicator) is a replacement for the NavBall created by alexustas.  It provides more information and greater control than the stock NavBall.  There are three components to the FDAI: The FDAI instrument itself, the FDAI GUID mode control panel, and the scale selector switches.  Each are described below.
 
 ## FDAI Instrument
 The FDAI contains a replacement NavBall, which should be familiar to KSP'ers.  The NavBall in the FDAI functions in the same way as the stock NavBall, but without the glowing direction indicator icons.  In addition to the NavBall, there are three Error Scale needles, three Rate indicator arrows, and one roll indicator chevron.  An error flag extends when an invalid mode is selected, and a docking flag extends when the error needles are in docking port alignment mode.
@@ -30,15 +30,28 @@ The +/- selector switch controls whether the FDAI points towards a vector or tow
 
 ### Mode Dial
 
-The mode dial controls which vector the error needles will track.  Going clockwise from the first position, these settings are
+The mode dial controls which vector the error needles will track.  Going clockwise from the first position, these settings are:
 
-* SURFACE
-* ORBITAL
-* RADIAL
-* NORMAL
-* M.NODE
-* TARGET
-* R.VEL
+* SURFACE - Directs the FDAI to display the vector towards surface-velocity prograde or retrograde (depending on the +/- switch setting).
+* ORBITAL - Places the FDAI in orbital prograde (+) or retrograde (-) mode.
+* RADIAL - Places the FDAI in radial out (+) or radial in (-) mode.
+* NORMAL - Places the FDAI in normal (+) or anti-normal (-) mode.
+* M.NODE - Places the FDAI in maneuver node mode.
+* TARGET - Places the FDAI in target (+) or docking port alignment (-) mode.  
+* R.VEL - Places the FDAI in target-relative velocity prograde (+) or retrograde (-).
+
+There are two additional modes for the FDAI.  The first is "Sync to SAS", which is enabled by setting the Sync to SAS switch on the panel to "ON".  The second mode is "Error", which occurs when an invalid mode is selected (Sync to SAS if SAS is off, M.NODE with no maneuver node, TARGET or R.VEL with no target, or docking port alignment mode when the requirements for DPA are not met).  When in Error mode, the FDAI displays an error flag on the corner of the navball window, and all error needles return to zero.
+
+#### Docking Port Alignment Mode
+
+When the FDAI is configured to TARGET -, it is in Docking Port Alignment mode.  This mode is used to guide the spacecraft to a docking port on the target craft.  In order for this mode to be enabled, the following requirements must be met:
+
+1. The vessel is targeting a docking port (not another vessel).
+2. The current reference transform of the vessel is a docking port.
+
+If either of these conditions are false, the DPAI goes into error mode.
+
+When in DPA mode, the FDAI provides yaw, pitch, and roll information on the error needles, allowing the pilot to align the craft with the targeted docking port.  This instrument combined with the ARRT and X-Pointer allows for fast, accurate manual docking operations.
 
 ### Sync to SAS Switch
 
@@ -83,3 +96,7 @@ Pitch is now aligned, but the craft is still pitching up: the Pitch Rate arrow i
 ![Example 4](http://imageshack.com/a/img923/1162/eZ8PH3.jpg)
 
 And here, finally, we've rolled the craft so the crew's heads are pointed "up" relative to the surface of the planet.  There's no real need to do so, of course.
+
+## Example: Docking
+
+(TODO)
