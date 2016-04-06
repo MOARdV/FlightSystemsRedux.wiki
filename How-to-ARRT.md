@@ -1,8 +1,8 @@
 The Altitude / Range-Range Rate instrument provides feedback during landing (and, optionally, launch) operations, as well as during rendezvous / docking operations in orbit.
 
-(image here)
+![ARRT layout](http://imageshack.com/a/img922/9489/ZqDjOE.jpg)
 
-The ARRT consists of the ARRT data display, the ARRT MODE selector switch, and the error indicator (ARRT ERR).
+The ARRT consists of the ARRT data display, the ARRT MODE selector switch, and the ARRT ERR error indicator.
 
 ## ARRT MODE Switch
 
