@@ -36,6 +36,12 @@ Long version: Read the familiarization manual for the IVA you are using.
 
 [Yarbrough Mk. 1-1 A2](Yarbrough Mk1-1A2)
 
+### Instruments
+
+Some of the instruments included in this mod pack are more complex than a simple "click and it does something" switch.  These instruments are detailed in greater depth on their own pages.
+
+[FDAI](How to FDAI): The FDAI is based on the NASA Apollo FDAI.  It is a replacement for the stock KSP NavBall that provides much greater capability.
+
 ## License
 
 The contents of this mod are released under the Creative Commons [Attribution-NonCommercial-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-nc-sa/4.0/) license (CC BY-NC-SA 4.0) with the following exceptions:
