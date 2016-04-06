@@ -41,7 +41,9 @@ Manual: [Yarbrough Mk. 1-1 A2](Manual Yarbrough Mk 1-1 A2)
 
 Some of the instruments included in this mod pack are more complex than a simple "click and it does something" switch.  These instruments are detailed in greater depth on their own pages.
 
-[FDAI](How to FDAI): The FDAI is based on the NASA Apollo FDAI.  It is a replacement for the stock KSP NavBall that provides much greater capability.
+[ARRT](How to ARRT): The Altitude / Range-Range Rate instrument is a dual-purpose instrument useful for landing and rendezvous.
+
+[FDAI](How to FDAI): The Flight Directory / Attitude Indicator is based on the NASA Apollo FDAI.  It is a replacement for the stock KSP NavBall that provides much greater capability.
 
 ## License
 
