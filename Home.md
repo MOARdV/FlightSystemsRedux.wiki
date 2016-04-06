@@ -15,6 +15,7 @@ The following are all requirements for using FlightSystemsRedux (and not include
 * [ASET Props Pack](http://forum.kerbalspaceprogram.com/threads/129305) v1.3 or later
 * [ASET Avionics Pack](http://forum.kerbalspaceprogram.com/threads/129364) v1.0 or later
 * [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) v2.6.21 or later
+* [Mk. 1-1 A2 Command Pod](http://forum.kerbalspaceprogram.com/index.php?/topic/88604-wip-105-2-kerbal-command-pod-mk-1-1-a2-alpha-04-spacedock/) Alpha 0.4 or later for the Mk. 1-1 A2 Pod.
 
 Earlier versions of those mods may work, but such configurations are untested and unsupported.
 
@@ -32,9 +33,9 @@ TL;DR: start playing.  Almost everything is clickable, or it provides informatio
 
 Long version: Read the familiarization manual for the IVA you are using.
 
-[FASA Gemini](FASA Gemini)
+Manual: [FASA Gemini](FASA Gemini)
 
-[Yarbrough Mk. 1-1 A2](Yarbrough Mk1-1A2)
+Manual: [Yarbrough Mk. 1-1 A2](Yarbrough Mk1-1A2)
 
 ### Instruments
 
