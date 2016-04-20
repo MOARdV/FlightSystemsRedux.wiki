@@ -13,7 +13,7 @@ If you haven't skimmed through the "How to" pages on this wiki, you should do th
 The Command Pilot (left seat) is responsible for most aspects of flight management.  It consists of the command pilot console, the left bulkhead console, and the right command pilot console.
 
 ### Command Pilot Console
-![Command Pilot](http://imageshack.com/a/img921/7867/ihlW70.jpg)
+![Command Pilot](http://imageshack.com/a/img924/1449/arCDGV.jpg)
 
 (TODO)
 
@@ -73,3 +73,58 @@ The primary switch console contains four rows of five switches.
 * `RCS` - Toggles RCS.
 * `RADAR` - Enables target acquisition radar (when installed).
 * `FUEL CELL` - Enables onboard generators or fuel cells (when installed).
+
+## Pilot Console
+
+![Pilot Console](http://imageshack.com/a/img923/8507/huFBZr.jpg)
+
+The Pilot Console is for the Kerbal sitting in the right seat of the command pod.  It includes a Flight Director / Attitude Indicator and GUID panel, allowing the pilot to assist the command pilot in navigation.  Both units and their controls are tied together, so changing settings on either GUID panel will affect both FDAI instruments.  Future updates may decouple the pilot's FDAI from the command pilot's FDAI.  The console also includes two Multi-Function Displays (currently off-the-shelf JSI MFDs) and a status indicator lamp panel on the far right end.
+
+On the side of the center console are analog an static altimeter and a vertical speed indicator.  Like those instruments for the Command Pilot, these instruments function only in the atmosphere.  Next to these instruments on the main console are the radio / communication controls.  These include a mode selector switch, transmit and receive lamps, and a Push-to-Talk button (`PTT`) to initiate communications with CapCom.  _NOTE: PTT button, and the Rx and Tx lamps only function when Chatterer v0.9.8 or later is installed_.  There is also the Maneuver Planning Panel.
+
+### Maneuver Planning Panel
+
+![MPP](http://imageshack.com/a/img923/4910/21fTeV.jpg)
+
+The Maneuver Planning Panel is situated below the Pilot's FDAI.  The MPP consists of two numeric displays, one for altitude (top) and one for inclination (bottom); several buttons; an altitude select knob; a store enable switch; and two knobs.  The MPP is used to generate maneuver plans through the on-board flight computer _(Requires MechJeb)_.
+
+#### Altitude Select and Read Altitude
+
+The Altitude Select knob `ALT SEL` can be used to quickly load the altitude register with one of three values during flight: `AP` to select the current apoapsis, `PE` to select the current periapsis, and `ALT` to select the current altitude.  The fourth position, `STBY`, disables loading the altitude register.
+
+Once an altitude is selected, pressing the Read Altitude button `READ ALT` will transfer the selected value into the altitude register.
+
+#### Altitude Adjustment
+
+The altitude is displayed in kilometers.  The knob next to the altitude display is used to adjust the value in the altitude register.  _You can click and hold either above the knob or below the knob to auto-turn it, so you don't have to click repeatedly._
+
+#### Inclination Adjustment
+
+Launch inclination can be adjusted using the knob next to the lower numeric display.  Note that this control only has effect for selecting launch inclination.  Pressing the `SEL` button on the tip of the knob will transfer the displayed inclination to the Ascent Guidance computer.
+
+#### Setting Altitude
+
+Once the desired altitude is displayed on the altitude display, set the `STO ENABLE` switch to 'on' (up) to allow writing the contents of the altitude register to the flight computer.  Then, press one of the buttons in the column next to the enable switch to transfer values:
+
+* `LAUNCH ALT` - Set the target orbital altitude in the Ascent Guidance computer.
+* `STO ALT` - Generate a maneuver node that will circularize the orbit at the specified altitude.
+* `STO AP` - Generate a maneuver node that will change the current apoapsis to the new value.  The node is scheduled at the next periapsis.
+* `STO PE` - Generate a maneuver node that will change the current periapsis to the new value.  The node is scheduled at the next apoapsis.
+
+If the altitude in the altitude register is invalid for a selected node (eg, setting Pe above Ap), no maneuver node is generated.
+
+#### Additional Modes
+
+When the Yarbrough command pod is tracking a target, the following two buttons are enabled:
+
+The `MATCH VEL` button will generate a maneuver node that matches velocity with the current target when the vessel is at its closest approach.
+
+The `PLOT XFR` button will generate a maneuver node that represents a Hohmann transfer to the current target.
+
+#### Flag Indicators
+
+There are two flag / status indicators in the lower right corner of the cluster:
+
+`MNVR NODE` is indicated when there is a maneuver node scheduled.  It can be used to confirm that the store command succeeded when changing Ap / Pe or circularizing.
+
+`MECHJEB` is indicated when the MechJeb autopilot is engaged.
