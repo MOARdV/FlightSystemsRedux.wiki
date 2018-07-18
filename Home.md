@@ -1,9 +1,11 @@
-#Flight Systems Redux
+# Flight Systems Redux
 _MOARdV Flight Systems Familiarization Manual_
 
 Revision 4.0 2016xxxx
 
-##Overview
+**NOTE:** This mod is intended for RasterPropMonitor.  It has not been updated in a *long* time.
+
+## Overview
 FlightSystemsRedux is a mod that contains updated RasterPropMonitor IVA configurations for use in KSP. It is a revision and update of the FASA Gemini Modernization 2.0 last updated in 2014, and it provides a way to showcase RasterPropMonitor capabilities without resorting to all-glass cockpits.
 
 ## Requirements
